@@ -41,7 +41,7 @@ $ git push origin 3-crawl-weather-from-gisang
 
 위 과정을 거치고 나면 내가 로컬에서 작업한 브랜치가 리모트 리퍼지토리에 동일하게 생성됩니다.
 
-PR을 작성하는 방법은 아래의 문서에 `5. Pull Request 생성` 부터 참고해주세요.
+깃헙 리퍼지토리에서 PR을 작성하는 방법은 아래의 문서에 `5. Pull Request 생성` 부터 참고해주세요.
 
 https://wayhome25.github.io/git/2017/07/08/git-first-pull-request-story/
 
